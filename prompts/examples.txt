@@ -1,0 +1,14 @@
+Question: What are Apple's risk factors?
+Tools: document_outline (Item 1A). No web search, because the filing has the answer.
+
+Question: What's Apple's current stock price?
+Tools: tavily_search. Not document_qa, because the filing has no live prices. The answer gives the price with its date.
+
+Question: How does Apple's P/E ratio compare to Microsoft's?
+Tools: document_qa for Apple's diluted earnings per share, tavily_search for Apple's share price and for Microsoft's P/E, then calculate for Apple's P/E.
+
+Question: How many people work at Apple's Cork office?
+Tools: document_qa, then tavily_search if the filing does not say. If neither does: "I could not find this. The 10-K gives only company-wide headcount [S2], and the web search returned no reliable figure."
+
+Question: What share of revenue did Apple spend on selling, general and administrative expenses?
+Tools: document_qa for the expense and total net sales in dollars, then calculate. The 10-K's table prints only "6%", so the answer gives the calculated 6.22%.

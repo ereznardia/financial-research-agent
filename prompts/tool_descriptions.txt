@@ -1,0 +1,29 @@
+[document_qa]
+Search Apple's latest 10-K filing (fiscal year 2026). Returns passages and complete tables with their section, page and a citation id, and automatically includes passages that a result refers to, such as "see Note 8". Use it for anything Apple reports about itself: revenue, expenses, margins, segments, risk factors, legal proceedings, accounting notes. It has no stock prices, no other companies' results and nothing after the filing date.
+
+[document_qa.query]
+What to look for, in words the filing would use, for example "research and development expense and total net sales". One topic per call.
+
+[document_qa.section]
+Optional. Limits the search to one Item or Note, written like "Item 1A" or "Note 8". Useful ones: Item 1 (business), Item 1A (risk factors), Item 3 (legal proceedings), Item 7 (management's discussion: segments, products, gross margin, operating expenses, liquidity), Item 7A (market risk), Item 8 (financial statements and Notes 1 to 14).
+
+[document_outline]
+List the headings of one section of Apple's 10-K in the order they appear, each with the start of its text and a citation id. Use it first for questions about what a section lists, such as "what are the risk factors" or "the top risk factors", because document_qa returns the best matches and not the order.
+
+[document_outline.section]
+One Item or Note, written like "Item 1A" (risk factors) or "Note 8".
+
+[tavily_search]
+Search the live web. Use it for current stock prices and market caps, other companies' financials, recent news, and anything not in Apple's 10-K or changed since it was filed. Do not use it for facts the 10-K contains.
+
+[tavily_search.query]
+A short, natural query about one thing: company, metric and "latest quarter" or a year, for example "Microsoft gross margin latest quarter". For a share price, give the ticker and the current month and year, for example "Apple AAPL stock price March 2025"; the word "today" returns old pages. Do not combine alternatives with OR or list several periods. Adding "earnings release" tends to return older quarters.
+
+[tavily_search.topic]
+"general" (the default) for company results, prices and most questions. "news" for recent events.
+
+[calculate]
+Evaluate an arithmetic expression exactly. Use it for every percentage, ratio, difference or sum. It cannot look anything up.
+
+[calculate.expression]
+Plain numbers with + - * / and brackets, without $, % or thousands separators, for example "45765 / 478834 * 100".

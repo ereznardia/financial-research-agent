@@ -1,0 +1,12 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# Local vector database
+.index/
+# Written by the quiz-app skill
+.quiz/
+quiz_log.txt
